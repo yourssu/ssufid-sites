@@ -99,11 +99,7 @@ start;widows: 2;-webkit-text-stroke-width: 0px;text-decoration-thickness: initia
 text-decoration-style: initial;text-decoration-color: initial;word-spacing:
 0px"><span style="outline: 0px"><b><span style="font-size:9.0pt;font-family:나눔고딕;
 color:#3A32C3;border:none windowtext 1.0pt;
-padding:0cm"><span lang="EN-US" style="color: rgb(0, 0, 0);">2차 졸업시험 결과</span></span></b></span>&nbsp; &nbsp;</p><p style="margin:0cm;margin-bottom:.0001pt;vertical-align:baseline;outline: 0px;
-font-variant-ligatures: normal;font-variant-caps: normal;orphans: 2;text-align:
-start;widows: 2;-webkit-text-stroke-width: 0px;text-decoration-thickness: initial;
-text-decoration-style: initial;text-decoration-color: initial;word-spacing:
-0px">&nbsp;</p><table border="0" cellpadding="0" cellspacing="0" class="__se_tbl" style="">
+padding:0cm"><span lang="EN-US" style="color: rgb(0, 0, 0);">2차 졸업시험 결과</span></span></b></span>&nbsp; &nbsp;</p><table border="0" cellpadding="0" cellspacing="0" class="__se_tbl" style="">
  <colgroup><col style="width:82.66666666666667px;">
  <col style="width:72px;">
  <col style="width:14.666666666666666px;">
@@ -614,15 +610,21 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
   <td style="height:22px; width:14.666666666666666px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4;">&nbsp;</td>
-  <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
+  <td class="xl73" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; border-top:none">20230080</td>
+	border-top:none;
+	border-right:1px solid #4472C4;
+	border-bottom:none;
+	border-left:1px solid #4472C4;">20230078</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
-  <td class="xl68" style="height:22px; width:98.66666666666667px; font-size:10.0pt;
+  <td class="xl81" style="height:22px; width:98.66666666666667px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; border-top:none;border-left:none">전공,영어시험</td>
+	border-top:none;
+	border-right:1px solid #4472C4;
+	border-bottom:none;
+	border-left:1px solid #4472C4; border-left:none">시험불가</td>
   <td class="xl71" style="height:22px; width:68px; text-align:center;
 	border-top:none;
 	border-right:1px solid #4472C4;
@@ -639,18 +641,15 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
   <td style="height:22px; width:14.666666666666666px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4;">&nbsp;</td>
-  <td class="xl73" style="height:22px; width:76px; font-size:10.0pt;
+  <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
-	border-top:none;
-	border-right:1px solid #4472C4;
-	border-bottom:none;
-	border-left:1px solid #4472C4;">20230084</td>
+	border:1px solid #4472C4;">20230080</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
   <td class="xl68" style="height:22px; width:98.66666666666667px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; border-top:none;border-left:none">전공,영어시험</td>
+	border:1px solid #4472C4; border-left:none">전공,영어시험</td>
   <td class="xl71" style="height:22px; width:68px; text-align:center;
 	border-top:none;
 	border-right:1px solid #4472C4;
@@ -667,9 +666,12 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
   <td style="height:22px; width:14.666666666666666px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4;">&nbsp;</td>
-  <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
+  <td class="xl73" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4;">20230086</td>
+	border-top:none;
+	border-right:1px solid #4472C4;
+	border-bottom:none;
+	border-left:1px solid #4472C4;">20230084</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
@@ -701,7 +703,7 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
 	border:1px solid #4472C4;">&nbsp;</td>
   <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; border-top:none">20230088</td>
+	border:1px solid #4472C4;">20230086</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
@@ -726,7 +728,7 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
 	border:1px solid #4472C4;">&nbsp;</td>
   <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; border-top:none">20230091</td>
+	border:1px solid #4472C4; border-top:none">20230088</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
@@ -751,7 +753,7 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
 	border:1px solid #4472C4;">&nbsp;</td>
   <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; border-top:none">20233418</td>
+	border:1px solid #4472C4; border-top:none">20230091</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
@@ -776,6 +778,31 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
 	border:1px solid #4472C4;">&nbsp;</td>
   <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
 	text-align:center;
+	border:1px solid #4472C4; border-top:none">20233418</td>
+  <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
+	text-align:center;
+	border:1px solid #4472C4; border-top:none;border-left:none">불합격</td>
+  <td class="xl68" style="height:22px; width:98.66666666666667px; font-size:10.0pt;
+	text-align:center;
+	border:1px solid #4472C4; border-top:none;border-left:none">전공,영어시험</td>
+  <td class="xl71" style="height:22px; width:68px; text-align:center;
+	border-top:none;
+	border-right:1px solid #4472C4;
+	border-bottom:none;
+	border-left:1px solid #4472C4; border-left:none">　</td>
+ </tr>
+ <tr style="height:22px;">
+  <td class="xl64" style="width:82.66666666666667px; font-size:10.0pt;
+	text-align:center;
+	border:1px solid #4472C4; height:22px;border-top:none">20222464</td>
+  <td class="xl68" style="height:22px; width:72px; font-size:10.0pt;
+	text-align:center;
+	border:1px solid #4472C4; border-top:none;border-left:none">합격</td>
+  <td style="height:22px; width:14.666666666666666px; font-size:10.0pt;
+	text-align:center;
+	border:1px solid #4472C4;">&nbsp;</td>
+  <td class="xl64" style="height:22px; width:76px; font-size:10.0pt;
+	text-align:center;
 	border:1px solid #4472C4; border-top:none">20233460</td>
   <td class="xl68" style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
@@ -792,7 +819,7 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
  <tr style="height:22px;">
   <td class="xl64" style="width:82.66666666666667px; font-size:10.0pt;
 	text-align:center;
-	border:1px solid #4472C4; height:22px;border-top:none">20222464</td>
+	border:1px solid #4472C4; height:22px;border-top:none">20222486</td>
   <td class="xl68" style="height:22px; width:72px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4; border-top:none;border-left:none">합격</td>
@@ -809,23 +836,6 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
 	text-align:center;
 	border:1px solid #4472C4;">&nbsp;</td>
   <td style="height:22px; width:68px; font-size:10.0pt;
-	text-align:center;
-	border:1px solid #4472C4;">&nbsp;</td>
- </tr>
- <tr style="height:22px;">
-  <td class="xl64" style="width:82.66666666666667px; font-size:10.0pt;
-	text-align:center;
-	border:1px solid #4472C4; height:22px;border-top:none">20222486</td>
-  <td class="xl68" style="height:22px; width:72px; font-size:10.0pt;
-	text-align:center;
-	border:1px solid #4472C4; border-top:none;border-left:none">합격</td>
-  <td style="height:22px; width:14.666666666666666px; font-size:10.0pt;
-	text-align:center;
-	border:1px solid #4472C4;">&nbsp;</td>
-  <td colspan="3" style="height:22px; width:76px; font-size:10.0pt;
-	text-align:center;
-	border:1px solid #4472C4;">* 20230078 시험불가</td>
-  <td style="height:22px; width:60px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4;">&nbsp;</td>
  </tr>
@@ -1620,19 +1630,9 @@ text-decoration-style: initial;text-decoration-color: initial;word-spacing:
   <td style="height:22px; width:68px; font-size:10.0pt;
 	text-align:center;
 	border:1px solid #4472C4;">&nbsp;</td>
- </tr></tbody></table><p style="margin:0cm;margin-bottom:.0001pt;vertical-align:baseline;outline: 0px;
-font-variant-ligatures: normal;font-variant-caps: normal;orphans: 2;text-align:
-start;widows: 2;-webkit-text-stroke-width: 0px;text-decoration-thickness: initial;
-text-decoration-style: initial;text-decoration-color: initial;word-spacing:
-0px">&nbsp;</p><p style="margin:0cm;margin-bottom:.0001pt;vertical-align:baseline;outline: 0px;
-font-variant-ligatures: normal;font-variant-caps: normal;orphans: 2;text-align:
-start;widows: 2;-webkit-text-stroke-width: 0px;text-decoration-thickness: initial;
-text-decoration-style: initial;text-decoration-color: initial;word-spacing:
-0px"><span style="outline: 0px"><b><span style="font-size:9.0pt;font-family:나눔고딕;
-color:#3A32C3;border:none windowtext 1.0pt;
-padding:0cm"><span lang="EN-US" style="color: rgb(0, 0, 0);"></span></span></b></span></p><p>&nbsp;</p><span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span><span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span>
+ </tr></tbody></table><p>&nbsp;</p><span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span><span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span>
 </div>]]></content:encoded>
-      <atom:updated>2026-12-02T11:02:50.312511976Z</atom:updated>
+      <atom:updated>2026-12-03T13:40:06.577870196Z</atom:updated>
     </item>
     <item>
       <title>[공지]26-2학기 졸업시험 결과 및 재시험 일정 안내</title>
