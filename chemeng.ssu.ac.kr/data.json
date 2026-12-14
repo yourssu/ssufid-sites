@@ -4,6 +4,22 @@
   "description": "숭실대학교 화학공학과 홈페이지의 공지사항을 제공합니다.",
   "items": [
     {
+      "id": "784",
+      "url": "http://chemeng.ssu.ac.kr/sub/sub03_01.php?boardid=notice1&mode=view&idx=784&sk=&sw=&offset=&category=",
+      "author": "관리자",
+      "title": "2026-겨울방학 AX특성화학과 비교과 프로그램(신청: 12/15(화)~12/17(목))",
+      "description": null,
+      "category": [
+        "학부공지사항"
+      ],
+      "created_at": "2026-12-14T00:00:00+09:00",
+      "updated_at": null,
+      "thumbnail": null,
+      "content": "<div class=\"body\">\n\t\t\t\n\t<p><img src=\"/uploaded/webedit/2612/783c1e881671a6f5701ecf871ce7a168_1797201815_48.png\" title=\"783c1e881671a6f5701ecf871ce7a168_1797201815_48.png\"></p><p><img src=\"/uploaded/webedit/2612/783c1e881671a6f5701ecf871ce7a168_1797202555_66.png\" title=\"783c1e881671a6f5701ecf871ce7a168_1797202555_66.png\">&nbsp;</p><p><br></p><p><br></p>\n\t</div>",
+      "attachments": [],
+      "metadata": null
+    },
+    {
       "id": "783",
       "url": "http://chemeng.ssu.ac.kr/sub/sub03_01.php?boardid=notice1&mode=view&idx=783&sk=&sw=&offset=&category=",
       "author": "관리자",
