@@ -4,6 +4,20 @@
   "description": "숭실대학교 전자정보공학부 공지사항을 제공합니다.",
   "items": [
     {
+      "id": "2931",
+      "url": "http://infocom.ssu.ac.kr/kor/notice/undergraduate.php?m=v&idx=2931&pNo=1&code=notice",
+      "author": null,
+      "title": "(졸업예정자대상) 2026학년도 2월 졸업논문 및 성적표 제출 안내",
+      "description": null,
+      "category": [],
+      "created_at": "2026-12-22T00:00:00+09:00",
+      "updated_at": null,
+      "thumbnail": null,
+      "content": "\n\t\t<p><span style=\"font-size: 11pt;\">학부사무실입니다.</span></p><p>&nbsp;</p><p><span style=\"font-size: 11pt;\">학생들의 문의가 많아 자세한 내용을 공지드립니다.</span></p><p>&nbsp;</p><p><span style=\"font-size: 11pt;\">졸업논문 절차는 크게 세 단계입니다.</span></p><p>&nbsp;</p><p><span style=\"font-size: 11pt;\">1. 교수님께 논문성적표와 완성된 논문파일 제출 (12월 24일까지)</span></p><p><span style=\"font-size: 11pt;\">2,. 학부사무실에 책제본 된 논문 제출 (1월까지 제출됨)</span></p><p><span style=\"font-size: 11pt;\">3. 유세인트 공지를 확인하고 기한내에 졸업확정신고 하기</span></p><p>&nbsp;</p><p>&nbsp;<br>*지도교수님 외 학부장님, 심사위원 교수님 날인은 모두 하지않고 제출하시면 됩니다. (논문, 성적표 모두)&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p><span style=\"font-size: 11pt;\">1-1. 졸업논문성적표 (학번, 이름, 논문제목 기입) + 졸업논문 파일&nbsp;</span></p><p><span style=\"font-size: 11pt;\">12월 24일까지 지도교수님께 제출 (이메일로 가능)&nbsp;</span></p><p><span style=\"font-size: 11pt;\">-&gt; 학생이 교수님께 성적표와 논문을 제출했다면 교수님께 제출한 서류는 끝난 것입니다.&nbsp;</span></p><p><span style=\"font-size: 11pt;\">&nbsp;교수님께서 바로 메일로 성적표를 회신주실수도 있고, 직접 학생들 파일을 취합해서 학부사무실로 직접 전달해주시는 경우도 있습니다. 학생들은 졸업 사정표에 뜨지 않는다면 1월중에 학부사무실에 연락해서 확인해보시기 바랍니다.&nbsp;</span></p><p>&nbsp;</p><p>&nbsp;</p><p><span style=\"font-size: 11pt;\">2-1. 학부사무실에 책제본을 제출해야하고, 12월 30일까지 제출이 원칙이지만</span></p><p><span style=\"font-size: 11pt;\">학생들의 편의를 위해서 1월까지도 받을 예정입니다. 졸업논문성적은 학사시스템에 입력하는 기한이 있으므로 성적표 제출만 꼭 기한을 지켜주세요</span></p><p>&nbsp;</p><p>&nbsp;</p><p><span style=\"font-size: 11pt;\">3-1. 성적표 제출 및 논문 제출을 모두 완료하였다면, 유세인트 학사팀 공지에 따라 졸업확정신고를 하셔야 졸업이 완료됩니다.</span></p><p><span style=\"font-size: 11pt;\">확정신고가 되지 않으면 졸업이 되지 않을 수 있습니다 (0학점 재학여부를 선택해야하므로)</span></p><p><span style=\"font-size: 11pt;\">학생들은 착오없이 신청바랍니다.</span></p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>\t",
+      "attachments": [],
+      "metadata": null
+    },
+    {
       "id": "2928",
       "url": "http://infocom.ssu.ac.kr/kor/notice/undergraduate.php?m=v&idx=2928&pNo=1&code=notice",
       "author": null,
@@ -1791,20 +1805,6 @@
           "mime_type": null
         }
       ],
-      "metadata": null
-    },
-    {
-      "id": "2472",
-      "url": "http://infocom.ssu.ac.kr/kor/notice/undergraduate.php?m=v&idx=2472&pNo=1&code=notice",
-      "author": null,
-      "title": "[공학교육혁신팀] 2025 공공데이터 활용 경진대회 학과 홍보 협조 요청(~1/9)",
-      "description": null,
-      "category": [],
-      "created_at": "2025-12-02T00:00:00+09:00",
-      "updated_at": null,
-      "thumbnail": null,
-      "content": "\n\t\t<p>&nbsp;</p><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">안녕하세요, 공학교육혁신팀 이지수입니다.&nbsp;</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><br></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">대학혁신지원사업으로 공학교육혁신센터에서 공공데이터 활용 경진대회를 개최합니다.</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">학생들의 창의적인 아이디어 발굴과 데이터 활용 역량 강화를 위해 진행하는 프로그램으로,</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">학과 홈페이지 및 학생 커뮤니티 등을 통해 학생들이 참여할 수 있도록 홍보 협조를 부탁드립니다.</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><br><b><span style=\"font-size: 14pt;\">[공공데이터 활용 경진대회]</span></b></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">1) 접수기간: 2025.12.8.(월)~2026.1.9.(금)</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">2) 참가자격: 학부 재(휴)학생 개인</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">3) 신청방법: 슈패스에서 양식 다운로드하여 작성 및 업로드</span></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><span style=\"font-size: 14pt;\">&nbsp; &nbsp;</span><b><span style=\"font-size: 14pt;\">*슈패스 링크</span></b><span style=\"font-size: 14pt;\">&nbsp;</span><a data-saferedirecturl=\"https://www.google.com/url?q=https://path.ssu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq%3D1f561b8518e317dc8714d23bd276ea84%26paginationInfo.currentPageNo%3D1&amp;source=gmail&amp;ust=1764727270509000&amp;usg=AOvVaw38p9016Bqvh8wnLZqGmGAS\" href=\"https://path.ssu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=1f561b8518e317dc8714d23bd276ea84&amp;paginationInfo.currentPageNo=1\" style=\"color: rgb(17, 85, 204);\" target=\"_blank\"><span style=\"font-size: 14pt;\">https://path.ssu.ac.kr/</span><wbr><span style=\"font-size: 14pt;\">ptfol/imng/icmpNsbjtPgm/</span><wbr><span style=\"font-size: 14pt;\">findIcmpNsbjtPgmInfo.do?</span><wbr><span style=\"font-size: 14pt;\">encSddpbSeq=</span><wbr><span style=\"font-size: 14pt;\">1f561b8518e317dc8714d23bd276ea</span><wbr><span style=\"font-size: 14pt;\">84&amp;paginationInfo.</span><wbr><span style=\"font-size: 14pt;\">currentPageNo=1</span></a></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><br></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><img src=\"/se2/photo_uploader/upload/1764641061.jpg\" title=\"1764641061.jpg\"><br style=\"clear:both;\"><br></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><br></div><div style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><br></div><div dir=\"ltr\" style=\"color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; background-color: rgb(255, 255, 255);\"><br></div><p>&nbsp;</p>\t",
-      "attachments": [],
       "metadata": null
     }
   ]
