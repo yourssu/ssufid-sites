@@ -4,6 +4,28 @@
   "description": "숭실대학교 영화예술전공 홈페이지의 공지사항을 제공합니다.",
   "items": [
     {
+      "id": "851",
+      "url": "http://ssfilm.ssu.ac.kr/notice/index",
+      "author": "student2",
+      "title": "2026-2학기 다전공 신청/변경/포기 안내(2차)",
+      "description": null,
+      "category": [
+        "학교 공지 "
+      ],
+      "created_at": "2026-12-28T14:47:55+09:00",
+      "updated_at": null,
+      "thumbnail": null,
+      "content": "<p><img class=\"aligncenter size-full wp-image-109498\" src=\"https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차002.png\" alt=\"\" width=\"992\" height=\"1403\" srcset=\"https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차002.png 992w, https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차002-212x300.png 212w, https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차002-768x1086.png 768w, https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차002-724x1024.png 724w\" sizes=\"(max-width: 992px) 100vw, 992px\" style=\"box-sizing: border-box; vertical-align: middle; border-style: none; max-width: 100%; display: block; margin-left: auto; margin-right: auto; font-family: Roboto, \"><img class=\"aligncenter size-full wp-image-109499\" src=\"https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차003.png\" alt=\"\" width=\"992\" height=\"1403\" srcset=\"https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차003.png 992w, https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차003-212x300.png 212w, https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차003-768x1086.png 768w, https://scatch.ssu.ac.kr/wp-content/uploads/sites/5/2026/12/2026-2학기-다전공신청_변경_포기-신청-안내2차003-724x1024.png 724w\" sizes=\"(max-width: 992px) 100vw, 992px\" style=\"box-sizing: border-box; vertical-align: middle; border-style: none; max-width: 100%; display: block; margin-left: auto; margin-right: auto; font-family: Roboto, \"></p><p>&nbsp;</p><p style=\"text-align: center; \" align=\"center\"><b><span style=\"color: rgb(120, 32, 185);\"><u><a href=\"https://scatch.ssu.ac.kr/공지사항/?f=all&category;& slug=2026-2학기-다전공-신청-변경-포기-안내2차&keyword;=다전공\" target=\"_blank\"><span style=\"color: rgb(120, 32, 185);\"><u><span style=\"font-size: 12pt;\">공지사항 바로가기</span></u></span></a></u></span></b></p><p style=\"text-align: center; \" align=\"center\"><b><span style=\"color: rgb(120, 32, 185);\"><br></span></b></p><p style=\"text-align: center; \" align=\"center\"><b><span style=\"color: rgb(120, 32, 185);\"><br></span></b></p>",
+      "attachments": [
+        {
+          "url": "http://ssfilm.ssu.ac.kr/download_file?filename=202612280247_45871.zip&filepath=%2Fresource%2Fupload%2Fnotice%2F2026-2%ED%95%99%EA%B8%B0-%EC%A0%84%EA%B3%B5%EB%B3%84-%EB%8B%A4%EC%A0%84%EA%B3%B5-%EC%84%A0%EB%B0%9C%EB%B0%A9%EB%B2%95.zip",
+          "name": "2026-2학기-전공별-다전공-선발방법.zip",
+          "mime_type": null
+        }
+      ],
+      "metadata": null
+    },
+    {
       "id": "850",
       "url": "http://ssfilm.ssu.ac.kr/notice/index",
       "author": "student2",
@@ -1710,22 +1732,6 @@
       "updated_at": null,
       "thumbnail": null,
       "content": "<div><p><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">- 일시: 2월 20일(금) 오후 12시 30분 학교 학위수여식 후</span></p><p><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">-장소 : 베어드홀 102호</span></p><p><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">-대상: 2025학년도 전기(26년 2월), 2024학년도 후기(25년 8월) 졸업생</span></p><p><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">-학위증과 졸업 선물은 이 때 수령합니다.</span></p><p><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">&nbsp;</span></p><p><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">*당일 학교 학위수여식 관계로 부분적으로 차량 주차 및 통행 통제 예정</span></p></div>",
-      "attachments": [],
-      "metadata": null
-    },
-    {
-      "id": "741",
-      "url": "http://ssfilm.ssu.ac.kr/notice/index",
-      "author": "student2",
-      "title": "2026 부트캠프(영화예술전공 신입생 OT)",
-      "description": null,
-      "category": [
-        "SSFilm 공지"
-      ],
-      "created_at": "2026-02-12T13:53:26+09:00",
-      "updated_at": null,
-      "thumbnail": null,
-      "content": "<div align=\"left\" malgun=\"\" gothic\",=\"\" \"맑은=\"\" 고딕\",=\"\" 돋움,=\"\" dotum,=\"\" helvetica,=\"\" \"apple=\"\" sd=\"\" gothic=\"\" neo\",=\"\" sans-serif;=\"\" font-size:=\"\" 14px;=\"\" background-color:=\"\" rgb(255,=\"\" 255,=\"\" 255);\"=\"\" style=\"color: rgb(51, 51, 51); font-family: NanumBarunGothic, 나눔바른고딕, nbg, NanumGothic, 나눔고딕, \"><p style=\"color: rgb(102, 102, 102);\"><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">-일시: 02/23(월) ~ 02/25(수) 09시~18시</span></p><p style=\"color: rgb(102, 102, 102);\"><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">-장소: 베어드홀 102호, 학과 실습공간 등</span></p><p style=\"color: rgb(102, 102, 102);\"><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">-대상: 2026 신입생 및 전과 전입생, 학생회 등</span></p><p style=\"color: rgb(102, 102, 102);\"><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">&nbsp;</span></p><p style=\"color: rgb(102, 102, 102);\"><span style=\"font-family: 나눔고딕, NanumGothic, sans-serif; font-size: 11pt;\">*해당 기간 행사 관계로 일부 실습실 사용에 어려움이 있을 수 있으니 참고 바랍니다.</span></p></div><div malgun=\"\" gothic\",=\"\" \"맑은=\"\" 고딕\",=\"\" 돋움,=\"\" dotum,=\"\" helvetica,=\"\" \"apple=\"\" sd=\"\" gothic=\"\" neo\",=\"\" sans-serif;=\"\" font-size:=\"\" 14px;=\"\" background-color:=\"\" rgb(255,=\"\" 255,=\"\" 255);\"=\"\" style=\"color: rgb(51, 51, 51); font-family: NanumBarunGothic, 나눔바른고딕, nbg, NanumGothic, 나눔고딕, \"><br></div>",
       "attachments": [],
       "metadata": null
     }
