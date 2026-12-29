@@ -4,6 +4,22 @@
   "description": "숭실대학교 전기공학부 학부소식 공지사항을 제공합니다.",
   "items": [
     {
+      "id": "400",
+      "url": "http://ee.ssu.ac.kr/sub/sub05_02.php?boardid=major&mode=view&idx=400&sk=&sw=&offset=0&category=",
+      "author": "elecadm",
+      "title": "(~1/9) 백마성적우수장학생 선발을 위한 외국어성적표 제출 안내",
+      "description": null,
+      "category": [
+        "Notice"
+      ],
+      "created_at": "2026-12-29T11:56:26+09:00",
+      "updated_at": null,
+      "thumbnail": null,
+      "content": "<p>장학금 관련 외국어 성적표 제출기한을 다음과 같이 안내하오니 기한 내에 제출하여 장학금 선발에 불이익이 없도록 하시기 바랍니다.</p><p><br></p><p>1. 제출기한 : 12월 29일(화) ~ 1월 9일(토)까지 &lt; 제출 기한 엄수&gt;</p><p>2. 제출방법 : 구글폼 제출&nbsp;</p><p><a href=\"https://forms.gle/FMopKFZfHwKb4LwB7\">https://forms.gle/FMopKFZfHwKb4LwB7</a></p><p><br></p><p><br></p><p>* 영어성적표는 핸드폰 어플을 사용하여 '문서스캔' - PDF 파일로 업로드 바랍니다.&nbsp;</p><p>*** 영어성적표는 매학기 제출해야 함.(사본제출 O, 테스트 페이지 X, 캡처X )&nbsp;</p><p>*** 영어성적을 받은 날짜가 최근 1년 이내인것만 유효함.(2025.12~ )</p><p>*** 1학년 1학기 학생은 장학점수에 외국어 성적 반영을 하지 않습니다.&nbsp;</p><p>&nbsp; &nbsp; &nbsp; 자세한 문의사항은 학부사무실로 연락주시기 바랍니다. ( 학부 사무실 : 02-820-0640)&nbsp;</p>",
+      "attachments": [],
+      "metadata": null
+    },
+    {
       "id": "399",
       "url": "http://ee.ssu.ac.kr/sub/sub05_02.php?boardid=major&mode=view&idx=399&sk=&sw=&offset=0&category=",
       "author": "elecadm",
@@ -25,11 +41,9 @@
       "author": "elecadm",
       "title": "2026학년도 2학기 기말고사 AI 활용 부정행위 관련 주의 사항 공지",
       "description": null,
-      "category": [
-        "Notice"
-      ],
+      "category": [],
       "created_at": "2026-11-30T17:48:18+09:00",
-      "updated_at": null,
+      "updated_at": "2026-12-29T04:48:24.831140556Z",
       "thumbnail": null,
       "content": "<p><img src=\"/uploaded/webedit/2611/8b6c13f75f1a3b6f8ed26ab9a00fce6b_1796028475_1555.JPG\" title=\"8b6c13f75f1a3b6f8ed26ab9a00fce6b_1796028475_1555.JPG\"><br style=\"clear:both;\"><br style=\"clear:both;\">&nbsp;</p>",
       "attachments": [],
@@ -447,9 +461,9 @@
         "Notice"
       ],
       "created_at": "2026-03-05T09:34:36+09:00",
-      "updated_at": null,
+      "updated_at": "2026-12-29T04:48:24.831140556Z",
       "thumbnail": null,
-      "content": "<p>2026-1학기 장학점 산정 변경 안내&nbsp;</p><p><br></p><p>기존 : 성적 - (진로지도상담여부 + 영어점수 + 전공학점이수)&nbsp;<br>변경 : 성적 - (영어점수+전공학점이수)&nbsp;<br><br>&nbsp;</p>",
+      "content": "<p>장학점수 산정 변경 안내&nbsp;</p><p><br></p><p>기존 : 성적 - (진로지도상담여부 + 영어점수 + 전공학점이수)&nbsp;<br>변경 : 성적 - (영어점수+전공학점이수)&nbsp;<br><br>&nbsp;</p>",
       "attachments": [],
       "metadata": null
     },
